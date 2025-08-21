@@ -1,10 +1,10 @@
 import React, { useEffect, useState } from 'react'
 import './products.css'
-import { CgFormatLeft } from 'react-icons/cg'
 import { FaChevronLeft, FaChevronRight } from 'react-icons/fa'
 
 type products = {
-  className:string
+  className:string,
+  title?:string,
 }
 
 type listT = {
@@ -14,7 +14,7 @@ type listT = {
 
 }
 
-const Products:React.FC<products> =({className}) => {
+const Products:React.FC<products> =({className,title}) => {
 
   const [items,setItems] = useState<listT[]>([])
   const [px,setPx] = useState(0)
@@ -51,7 +51,7 @@ const Products:React.FC<products> =({className}) => {
   return (
     <div className={className}>
       <div className="title-div">
-        <p className='title'>Best of Products</p>
+        <p className='title'>{title}</p>
       </div>
       
     <div className="collection" style={{transform:`translateX(-${px}%)`, transition:'transform 0.5s ease-in-out'}}>

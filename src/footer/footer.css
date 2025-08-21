@@ -1,0 +1,59 @@
+.upper-side{
+    display: flex;
+    justify-content: space-around;
+}
+
+.right-panel a{
+    color: white;
+}
+.right-panel{
+    display: flex;
+}
+.right-panel div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.left-panel{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 3fr 1fr;
+    gap: 5px;
+}
+.mail-us{
+    grid-column: 1/2;
+    grid-row: 1/2;
+}
+.Soical{
+    grid-column: 1/2;
+    grid-row: 2/3;
+}
+.leftLeft-panel{
+    grid-column: 2/3;
+    grid-row: 1/2;
+}
+.lower-side{
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+}
+.underline{
+    width: 1px;
+    background-color: white;
+}
+.underlinediv{
+    width: 100%;
+    height: 1px;
+    background-color: white;
+    margin:0.5rem 0rem;
+
+}
+footer p{
+    color: rgba(255, 255, 255, 0.399);
+}
+#special{
+    color: white;
+    margin-top: 0.5rem;
+}

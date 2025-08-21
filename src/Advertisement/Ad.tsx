@@ -34,7 +34,7 @@ const Ad:React.FC<adT> = ({className}) => {
   return (
     <div className={className}>
         <div className="image" >{data.map(imgUrl=>(<img src={imgUrl} style={{transform:`translateX(${index*-100}%)`}}></img>))}</div>
-        <div className="main-loading">{data.map((url,i)=>(<div className={`loading ${i === index?'active':''}`} style={{left:`${i*10}px`}}></div>))}</div>
+        <div className="main-loading">{data.map((_,i)=>(<div className={`loading ${i === index?'active':''}`} style={{left:`${i*10}px`}}></div>))}</div>
         <a className="Aleft" onClick={()=>setIndex(pr=>pr===0?data.length:(pr-1)%data.length)}><FaChevronLeft /></a>
         <a className="Aright" onClick={()=>setIndex(pr=>(pr+1)%data.length)}><FaChevronRight /></a>
         <div></div>
